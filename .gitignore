@@ -1,0 +1,40 @@
+# ── MATLAB ──────────────────────────────────────────────────────────────────
+# Data captures (c28daq.m writes one per run) and the legacy dump file.
+*.mat
+
+# MATLAB autosave / backup
+*.asv
+*.m~
+
+# ── CCS / TI toolchain build output ─────────────────────────────────────────
+# Regenerated on every build — don't track.
+firmware/Debug/
+firmware/Release/
+firmware/**/*.obj
+firmware/**/*.out
+firmware/**/*.map
+firmware/**/*.d
+firmware/**/*.pp
+firmware/**/*.opt
+firmware/**/*.absm
+
+# ── Runtime-generated ───────────────────────────────────────────────────────
+# c28daq.m writes this JS script on every flash cycle.
+firmware/loadAndRun.js
+
+# ── Eclipse / CCS workspace cruft ───────────────────────────────────────────
+# Kept: .project, .cproject, .ccsproject, .settings/, .launches/ — needed
+# for "Import as existing project" to work on a fresh clone.
+# Ignored: transient metadata that varies per-checkout.
+firmware/.metadata/
+firmware/.recommenders/
+
+# ── OS / editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
